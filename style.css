@@ -1,0 +1,17 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    text-align: center;
+}
+#spruchBox {
+    padding: 20px;
+    margin: 20px;
+    background: #eee;
+    border-radius: 10px;
+    font-size: 1.3em;
+}
+button {
+    padding: 10px 20px;
+    font-size: 1.2em;
+    border-radius: 10px;
+}
